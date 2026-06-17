@@ -1,0 +1,21 @@
+bcast:
+  ppn:
+    [0, binomial]
+    [4, knomial]
+    [8, binomial]
+    [12, direct]
+
+---
+reduce:
+  msize:
+    [0, table]:
+      ppn:
+        [0, binomial]
+        [16, knomial]
+    [4, knomial]
+    [8, table]:
+      nprocs:
+        [0, binomial]
+        [1, knomial]
+        [2, binomial]
+    [10, adaptive]
